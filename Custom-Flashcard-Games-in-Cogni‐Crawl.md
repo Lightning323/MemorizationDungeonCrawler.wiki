@@ -15,4 +15,9 @@ Game
 ```
 
 # Examples
-I'm not going to go over all of the details behind the format of the JSON files, especially since this might be subject to change in the future, however, I will post the templates for all of the built-in flashcard games in Cogni-Crawl that you can use as a guide for building your own custom games
+I'm not going to go over all of the details behind the format of the JSON files, especially since this might be subject to change in the future, however, I will post the templates for all of the built-in flashcard games in Cogni-Crawl that you can use as a guide for building your own custom games:
+
+* [addition.zip](https://github.com/user-attachments/files/23844412/addition.zip)
+* [multiplication.zip](https://github.com/user-attachments/files/23844413/multiplication.zip)
+* [music.zip](https://github.com/user-attachments/files/23844415/music.zip)
+* [subtraction.zip](https://github.com/user-attachments/files/23844416/subtraction.zip)
