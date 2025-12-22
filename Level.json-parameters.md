@@ -1,21 +1,35 @@
-An example of a dungeon is as follows
+# Basic Example for level.json
 ```
+{
+  "starting_answer_speed_sec": 5,
+  "goal_answer_speed_sec": 0.38,
+  "midgame_start_speed_percent": 0.1,
+  "midgame_goal_speed_percent": 0.7,
+  "name": "Treble and Base",
+
+  "dungeons": [
     {
-      "name": "Bass Dungeon",
-      "theme": "Jungle",
-      "boss_name": "The Bass Boss",
+      "name": "The Treble Dungeon",
+      "theme": "Dungeon",
+      "boss_name": "Treble Trouble",
       "themed_drill_levels": [
         {
-          "tags": ["bass"],
+          "tags": ["treble"],
           "count": 6
         }
       ],
       "goal_speed_percent": 0.8,
       "card_review_number": 8,
       "boss_card_review_number": 4,
-      "boss_level_arenas": 3,
       "complete_drill_levels": 0
     },
+    {
+      "name": "Bass Dungeon",
+      "theme": "Jungle",
+      ...
+    }
+  ]
+}
 ```
 
 # Dungeon parameters
