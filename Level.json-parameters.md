@@ -40,7 +40,7 @@
 | boss_name| Name of the boss|
 | boss_level_arenas| # of enemy arenas in boss level|
 |enemy_card_count| How many cards should enemies drill the player on? |
-|card_review_number| Number of times we want to review each flashcard from the deck in a level |
-|boss_card_review_number| How many times we want to review each flashcard from the deck in a bossfight |
+|card_count_multiplier| Number of times we want to review each flashcard from the deck in a level |
+|boss_card_count_multiplier| How many times we want to review each flashcard from the deck in a bossfight |
 |themed_drill_levels| How many levels at the beginning should focus only on specific cards|
 |complete_drill_levels|How many levels at the end should focus on all cards?|
